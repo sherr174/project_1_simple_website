@@ -1,3 +1,7 @@
+body {
+    background-color: lightcoral;
+}
+
 section.container {
     border: 10px deepskyblue solid;
     padding: 20px;
