@@ -1,0 +1,112 @@
+section.container {
+    border: 10px deepskyblue solid;
+    padding: 20px;
+
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+
+        .logo {
+            background-color: darkgrey;
+            height: 50px;
+            width: 50px;
+            border-radius: 50px;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+
+            a {
+                background-color: darkgrey;
+                color: white;
+                border-radius: 5px;
+                padding: 5px 10px;
+                text-decoration: none;
+
+                &:hover {
+                    background-color: deepskyblue;
+                }
+            }
+        }
+    }
+
+    section.hero {
+        img {
+            width: 100%;
+        }
+
+        &.bg_image {
+            height:300px;
+            background-image: url('images/lake_louise.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            div.content {
+                color: navy;
+                font-size: 50px;
+            }
+        }
+    }
+
+    section.products {
+        display: flex;
+        flex-direction: column;
+        padding: 10px;
+
+        div.product {
+            border: 1px dashed deepskyblue;
+
+            &.highlighted {
+                border-width: 3px;
+                border-style: solid;
+            }
+
+            .top-line {
+                display: flex;
+                justify-content: space-between;
+
+                p{
+                    text-transform: uppercase;
+                    font-size: 10px;
+                }
+            }
+
+            img{
+                width: 100%;
+            }
+        }
+    }
+}
+
+@media screen and (min-width: 600px) {
+    section.container {
+        section.products {
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: space-around;
+
+            .product {
+                width: 45%;
+            }
+        }
+    }
+}
+
+/*Overrides for desktop and up*/
+@media screen and (min-width: 1200px) {
+    section.container {
+        section.products {
+            .product {
+                width: 30%;
+            }
+        }
+    }
+}
